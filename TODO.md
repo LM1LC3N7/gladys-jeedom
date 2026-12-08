@@ -115,3 +115,4 @@ boxes, both handled), empty lists answer `"ok"`, a wrong key answers
 ## Next patch
 
 - Pilot wire review minors: see `_lots/hors-lot/jeedom-pilotwire-r2.md` (test « seul bouton Confort -2 », doc du bouton non rattaché).
+- 2026-12-08 — Logo: permitted; header logo of https://www.jeedom.com/ (https://back-website.jeedom.com/uploads/jeedom_logo_f536afe99d.svg, copied as is to assets/logo.svg); https://www.jeedom.com/mentions-legales has no clause on logos or marks; no brand or press page found; holder NOT clearly readable (footer and legal notice only say "Jeedom est une marque sponsorisée par Domadoo", publisher DOMADOO SAS), so the notice says "their respective owner"; to confirm.

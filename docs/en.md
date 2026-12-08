@@ -136,3 +136,5 @@ The integration logs (Gladys, the integration page) give the details.
 Everything stays on your local network: the integration talks to your Jeedom
 box only. The API key is stored as a secret by Gladys and never written in the
 logs.
+
+Jeedom and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Jeedom.

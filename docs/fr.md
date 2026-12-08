@@ -148,3 +148,5 @@ Les logs de l'intégration (Gladys, page de l'intégration) donnent le détail.
 Tout reste sur votre réseau local : l'intégration ne parle qu'à votre box
 Jeedom. La clé API est stockée comme un secret par Gladys et n'est jamais
 écrite dans les logs.
+
+Jeedom et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Jeedom ni approuvée par Jeedom.
